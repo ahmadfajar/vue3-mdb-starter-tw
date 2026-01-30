@@ -1,0 +1,54 @@
+{
+  "name": "vue3-mdb-starter-tw",
+  "description": "Vue MDBootstrap Starter Kit Project with TailwindCSS Framework",
+  "author": {
+    "name": "Ahmad Fajar",
+    "email": "ahmad.fajar234@hotmail.com"
+  },
+  "license": "BSD-3-Clause",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "run-p type-check build-only",
+    "preview": "vite preview",
+    "build-only": "vite build",
+    "type-check": "vue-tsc --noEmit -p tsconfig.app.json --composite false",
+    "format": "prettier --write src/"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.1.18",
+    "@vitejs/plugin-vue": "^6.0.3",
+    "pinia": "^3.0.4",
+    "tailwindcss": "^4.1.18",
+    "vite": "^7.3.1",
+    "vue": "^3.5.27",
+    "vue-mdbootstrap": "2.2.0",
+    "vue-router": "^4.6.4"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.2",
+    "@types/node": "^25.1.0",
+    "@types/sass": "^1.45.0",
+    "@types/vue": "^2.0.0",
+    "@vue/eslint-config-typescript": "^14.6.0",
+    "eslint": "^9.39.2",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-vue": "^10.7.0",
+    "npm-run-all": "^4.1.5",
+    "prettier": "^3.8.1",
+    "prettier-plugin-organize-attributes": "^1.0.0",
+    "prettier-plugin-organize-imports": "^4.3.0",
+    "prettier-plugin-sort-imports": "^1.8.9",
+    "sass": "^1.97.3",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.54.0",
+    "vue-eslint-parser": "^10.2.0",
+    "vue-tsc": "^3.2.4"
+  },
+  "packageManager": "yarn@4.12.0",
+  "resolutions": {
+    "vue-mdbootstrap": "portal:../vue-mdbootstrap"
+  }
+}

@@ -1,0 +1,45 @@
+@import 'tailwindcss';
+
+:root {
+  --sidedrawer-background: oklch(0.54 0.09 170.37);
+  --sidedrawer-foreground: oklch(0.95 0 0);
+  --sidedrawer-item-foreground: oklch(0.95 0.01 226);
+  --sidedrawer-item-foreground-secondary: oklch(0.8 0 0);
+  --sidedrawer-item-foreground-subtle: oklch(0.81 0.03 173.82);
+  --sidedrawer-item-active-background: oklch(0.39 0.07 170.62 / 0.6);
+  --sidedrawer-item-active-foreground: oklch(0.98 0 0);
+  --sidedrawer-item-active-foreground-secondary: oklch(0.89 0.03 173.82);
+  --sidedrawer-item-hover-background: oklch(0.39 0.07 170.62 / 0.3);
+}
+
+.fade-fast-enter-active,
+.fade-fast-leave-active {
+  transition: opacity 0.2s ease;
+}
+
+.fade-fast-enter-from,
+.fade-fast-leave-to {
+  opacity: 0;
+}
+
+.app-logo {
+  padding-left: 0.75rem;
+  padding-right: 0.25rem;
+}
+
+.app-logo > img {
+  height: 42px;
+}
+
+.md-appbar {
+  --md-appbar-title-font-weight: var(--font-weight-medium);
+}
+
+.md-popover-dropdown-menu .md-list {
+  --md-nav-item-font-size: 0.875rem;
+  --md-listview-padding-x: 0.375rem;
+}
+
+.md-popover-dropdown-menu > .md-list {
+  --md-listview-item-gap: 2px;
+}
