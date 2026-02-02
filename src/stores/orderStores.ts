@@ -56,7 +56,7 @@ export async function populate(count: number): Promise<BsArrayStore> {
       paymentStatus: payment,
       orderStatus: status,
       total: Helper.roundNumber(randomNumber(200.0, 5000.0), 2),
-      checked: false
+      checked: false,
     };
     ordersData.append(item);
   }
@@ -90,7 +90,7 @@ export function badgePaymentIcon(item: TOrderRecord): string {
 
 export function badgeOrderStatusColor(item: TOrderRecord): string {
   if (item.orderStatus === 'Delivered') {
-    return 'bg-green-600';
+    return 'bg-success';
   } else if (item.orderStatus === 'Shipped') {
     return 'bg-sky-500';
   } else if (item.orderStatus === 'Processing') {
@@ -100,7 +100,7 @@ export function badgeOrderStatusColor(item: TOrderRecord): string {
   }
 }
 
-export function badgeOrderStatusIcon(item: TOrderRecord) {
+export function badgeOrderStatusIcon(item: TOrderRecord): string | undefined {
   if (item.orderStatus === 'Delivered') {
     return 'done';
   } else {
